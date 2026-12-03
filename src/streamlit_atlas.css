@@ -1,0 +1,137 @@
+[data-testid="stMainBlockContainer"] {
+  max-width: 90rem;
+  padding-inline: clamp(1.05rem,3.8vw,4.25rem);
+}
+[data-testid="stAppViewContainer"], [data-testid="stAppHeader"] {
+  font-family: "Atlas Sans", system-ui, sans-serif;
+}
+[data-testid="stMain"] h1, [data-testid="stSidebar"] h1 {
+  font-family: "Atlas Bodoni", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -.06em;
+  line-height: 1.02;
+}
+[data-testid="stMain"] h1 { font-size: clamp(2.4rem,4.2vw,4rem); padding-bottom: .65rem; }
+[data-testid="stSidebar"] h1 { max-width: 12rem; font-size: 2rem; }
+[data-testid="stMain"] :is(h2,h3) {
+  font-family: "Atlas Sans", system-ui, sans-serif;
+  font-weight: 550;
+  line-height: 1.18;
+  letter-spacing: -.035em;
+}
+[data-testid="stMain"] h3 { font-size: clamp(1.15rem,1.65vw,1.55rem); }
+[data-testid="stSidebar"] [role="radiogroup"] { gap: .12rem; align-items: stretch; }
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  margin: 0;
+  padding: .38rem .55rem;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  width: 100%;
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+  background: color-mix(in srgb,currentColor 6%,transparent);
+}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  background: color-mix(in srgb,currentColor 10%,transparent);
+  border-color: color-mix(in srgb,currentColor 25%,transparent);
+}
+.st-key-audio_hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  justify-content: center;
+  min-height: clamp(14rem,20vw,18rem);
+  padding: clamp(1.25rem,3vw,2.7rem);
+  border: 1px solid #49414a;
+  border-radius: .4rem;
+  color: #f2edf0;
+  background: radial-gradient(ellipse at 2% 5%,#2c252f 0%,#17151c 48%,#08080a 90%);
+}
+.st-key-audio_hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 30%;
+  content: "";
+  background-color: #060607;
+  background-image: var(--atlas-sculpture);
+  background-position: right center;
+  background-size: auto 105%;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(90deg,transparent 0%,black 45%);
+  pointer-events: none;
+}
+.st-key-audio_hero h1 {
+  color: #f2edf0;
+  max-width: 12ch;
+  padding: 0 0 .11em;
+  font-size: clamp(3.1rem,5.1vw,5.7rem);
+  font-weight: 400;
+}
+.st-key-audio_hero h1 em { font-weight: 400; color: #d9c5cf; }
+.st-key-audio_hero [data-testid="stCaptionContainer"] p {
+  max-width: 45ch;
+  color: #dbd3d9;
+  font-size: clamp(.85rem,.95vw,1rem);
+  font-family: "Atlas Sans",system-ui,sans-serif;
+}
+.st-key-audio_hero [data-testid="stMarkdownContainer"] p:has(a) {
+  display:flex;
+  gap:.5rem;
+  flex-wrap:wrap;
+}
+.st-key-audio_hero [data-testid="stMarkdownContainer"] p a {
+  display:inline-flex;
+  align-items:center;
+  min-height:2.05rem;
+  padding:.2rem .65rem;
+  border:1px solid #786977;
+  border-radius:.2rem;
+  color:#f2edf0;
+  background:#211c24;
+  text-decoration:none;
+  font-size:.84rem;
+}
+.st-key-audio_hero [data-testid="stMarkdownContainer"] p a:hover { background:#403642; }
+.st-key-audio_hero [data-testid="stMarkdownContainer"] p a:focus-visible { outline:2px solid #e6d5e0; outline-offset:3px; }
+.st-key-atlas_chapter {
+  border-block: 1px solid color-mix(in srgb,currentColor 22%,transparent);
+  padding: clamp(1.1rem,2.1vw,2.15rem) clamp(1rem,2vw,2.2rem);
+  background: linear-gradient(110deg,rgba(142,129,151,.14),transparent 82%);
+}
+.st-key-atlas_chapter h1 { padding:0; max-width:22ch; }
+.st-key-atlas_chapter [data-testid="stMetric"] { border-left:1px solid #8b7989; padding-left:1rem; }
+.st-key-atlas_chapter [data-testid="stMetricValue"] { font:500 2.45rem/1.05 "Atlas Bodoni",Georgia,serif; }
+.st-key-audio_panel {
+  border-radius: .4rem;
+  background: linear-gradient(140deg,color-mix(in srgb,currentColor 6%,transparent),transparent 80%);
+  padding: clamp(.9rem,1.6vw,1.5rem);
+}
+.st-key-observation_detail {
+  border-left: 2px solid #aa91a0;
+  border-radius: 0 .24rem .24rem 0;
+  background: linear-gradient(112deg,rgba(146,122,140,.18),rgba(146,122,140,.055));
+  padding: 1rem 1.15rem;
+}
+.st-key-observation_detail [data-testid="stMetricValue"] {
+  font-family: "Atlas Bodoni",Georgia,serif;
+  font-size: clamp(2.9rem,4.1vw,4.3rem);
+  font-weight: 500;
+  line-height: 1.05;
+}
+[data-testid="stMain"] [data-testid="stExpander"] details {
+  border-radius: .32rem;
+  background: color-mix(in srgb,currentColor 2%,transparent);
+}
+@media (prefers-reduced-motion:no-preference) {
+  .st-key-audio_hero::before { animation: atlas-reveal .72s ease-out both; }
+  @keyframes atlas-reveal { from { opacity:.5; transform:translateX(7px); } to { opacity:1; transform:none; } }
+  [data-testid="stSidebar"] [role="radiogroup"] label { transition:background-color .18s ease,border-color .18s ease; }
+}
+@media (max-width:760px) {
+  [data-testid="stMainBlockContainer"] { padding-inline:1rem; }
+  .st-key-audio_hero { min-height:14rem; padding:1.05rem; }
+  .st-key-audio_hero::before { inset:0 0 0 30%; background-position:right -2rem bottom; background-size:auto 76%; mask-image:linear-gradient(90deg,transparent 3%,black 57%),linear-gradient(180deg,transparent 12%,black 39%); mask-composite:intersect; }
+  .st-key-audio_hero h1 { font-size:clamp(2.7rem,8vw,3.8rem); max-width:10ch; }
+  .st-key-audio_hero [data-testid="stCaptionContainer"] p { max-width:20ch; }
+  .st-key-audio_panel, .st-key-observation_detail { padding:.85rem; }
+}

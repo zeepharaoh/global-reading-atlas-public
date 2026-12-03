@@ -1,0 +1,74 @@
+:root {
+  color-scheme: light dark;
+  --adaptive-theme: 1;
+  --font-sans-default: -apple-system-body, ui-sans-serif, -apple-system, system-ui, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+  --font-sans: var(--vscode-font-family, var(--font-sans-default));
+  --background: var(--color-token-main-surface-primary, var(--color-background-surface, light-dark(#fff, #181818)));
+  --surface: var(--color-background-elevated-secondary-opaque, light-dark(#fcfcfc, #212121));
+  --surface-raised: var(--color-token-dropdown-background, light-dark(#fff, #282828));
+  --muted: light-dark(#f7f7f7, #282828);
+  --control: var(--color-background-control-opaque, light-dark(#fff, #212121));
+  --control-hover: light-dark(#f2f2f2, #303030);
+  --interaction-hover: var(--muted);
+  --interaction-active: var(--control-hover);
+  --text: var(--color-token-foreground, var(--color-text-foreground, light-dark(#1a1c1f, #fff)));
+  --secondary: var(--color-token-description-foreground, light-dark(#767676, #afafaf));
+  --border: var(--color-token-border, var(--color-border, light-dark(#ededed, #303030)));
+  --border-strong: var(--color-border-heavy, light-dark(#dfdfdf, #414141));
+  --accent: var(--color-text-accent, light-dark(#339cff, #99ceff));
+  --positive: var(--color-text-success, light-dark(#00a240, #40c977));
+  --negative: var(--color-text-error, light-dark(#e02e2a, #ff6764));
+  --chart-1: light-dark(#0285ff, #66b5ff);
+  --chart-2: light-dark(#924ff7, #ad7bf9);
+  --chart-3: light-dark(#04b84c, #40c977);
+  --chart-4: light-dark(#fb6a22, #ff8549);
+  --chart-5: light-dark(#ff66ad, #ff8cc1);
+  --chart-6: light-dark(#ffc300, #ffd240);
+  --chart-7: light-dark(#fa423e, #ff6764);
+  --chart-8: light-dark(#8f8f8f, #afafaf);
+  --chart-neutral-fill: color-mix(in srgb, var(--text) 3%, var(--surface));
+  --ranked-list-fill: color-mix(in srgb, var(--chart-1) 16%, var(--surface));
+  --ranked-list-fill-hover: color-mix(in srgb, var(--chart-1) 24%, var(--surface));
+  --movement-positive: color-mix(in srgb, var(--positive) 75%, var(--text));
+  --movement-negative: color-mix(in srgb, var(--negative) 75%, var(--text));
+  --movement-total: var(--secondary);
+  --card-radius: 16px;
+  --data-card-radius: 20px;
+  --data-card-background: var(--background);
+  --control-radius: 12px;
+  --mark-radius: 8;
+  --card-shadow: 0 4px 12px rgb(0 0 0 / 1%);
+  --shadow: 0 8px 16px -4px rgb(0 0 0 / 12%);
+}
+
+
+/* Original viewer palette, including chart legends and source panels. */
+:root:not([data-app-theme]),
+:root:is([data-app-theme="original"], [data-app-theme="classic"]) {
+  --background: light-dark(#f1f4f4, #14141b);
+  --surface: light-dark(#fcfdfd, #1e1e27);
+  --surface-raised: light-dark(#ffffff, #2b2934);
+  --muted: light-dark(#e1e8eb, #2a2731);
+  --control: var(--surface);
+  --control-hover: light-dark(#dce5e9, #39323d);
+  --text: light-dark(#23353b, #f2edf0);
+  --secondary: light-dark(#465962, #bab4c0);
+  --border: light-dark(#bdc9cd, #44404b);
+  --border-strong: light-dark(#82939a, #756b7c);
+  --accent: light-dark(#425e70, #d9c5cf);
+  --chart-1: light-dark(#455f76, #d9c5cf);
+  --chart-2: light-dark(#8a5847, #d9a780);
+  --chart-3: light-dark(#506d61, #97bbaf);
+  --chart-4: light-dark(#876a32, #d2ba77);
+  --chart-5: light-dark(#725a78, #b5a0ca);
+  --chart-6: light-dark(#416d83, #8cb8d0);
+  --dashboard-background: var(--background);
+  --data-app-chrome-background: light-dark(#e8edef, #18171e);
+  --data-card-background: var(--surface);
+  --card-surface-border: var(--border);
+  --data-card-radius: 12px;
+  --card-shadow: 0 2px 6px rgb(22 18 27 / 5%);
+  --font-sans: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --atlas-serif: "Bodoni Moda", Georgia, serif;
+  --atlas-display: var(--atlas-serif);
+}

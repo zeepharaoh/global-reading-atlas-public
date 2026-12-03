@@ -1,0 +1,57 @@
+{
+  "reviewed_on": "2026-12-03",
+  "scope": "Bounded official-source expansion and country research grouping",
+  "accepted": {
+    "audiobook_listening_observations": 1,
+    "audiobook_monetary_observations": 6,
+    "separate_listening_or_download_activity_observations": 3,
+    "explicit_not_asked_activity_cells": 2
+  },
+  "reviews": [
+    "industry_review_20261203.json",
+    "italy_audio_review_20261203.json",
+    "finland_audio_activity_review_20261203.json"
+  ],
+  "method_clarifications": [
+    {
+      "source_id": "eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/cache/metadata/en/cult_pcs_esms.htm",
+      "locator": "3.5 and 3.6",
+      "definition": "Age 16+ in private households"
+    },
+    {
+      "source_id": "eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/documents/1012329/21554078/EU-SILC_2022_modules_Assessment.pdf/5ad93a81-0c77-a659-454e-25da53fb8eb0",
+      "locator": "PDF page 14",
+      "sha256": "a7b0d9df7437c3887fd9ec1049240a343341349cd62417c8c9b3e6d9e8703668",
+      "definition": "Completed books including ebooks and audiobooks; excludes podcasts, schoolbooks, work manuals, magazines and journals"
+    }
+  ],
+  "holds": [
+    {
+      "country": "Finland",
+      "measure": "2025 audiobook monetary value",
+      "reason": "Official HTML and Excel disagree: EUR43.360m versus43.610m; no accepted separate monetary row"
+    },
+    {
+      "country": "New Zealand",
+      "measure": "Audiobook listening reach",
+      "reason": "43%,40%,60% and All readers bases remain unresolved; no inferred national annual rate"
+    },
+    {
+      "country": "Poland",
+      "measure": "2024 national audiobook listening",
+      "reason": "Exact audio bar and recall definition could not be validated"
+    },
+    {
+      "country": "Switzerland",
+      "measure": "Standalone national audiobook audience",
+      "reason": "Bounded search did not establish a validated audience extract; library lending is not population reach"
+    }
+  ],
+  "limits": [
+    "Search coverage is not exhaustive. No 100% completeness or certainty claim.",
+    "Historical releases newly reviewed, not new 2026 observations.",
+    "No country opportunity score, interpolation or cross-vintage growth."
+  ]
+}

@@ -1,0 +1,67 @@
+.atlas-revenue-main {
+  display: grid;
+  grid-template-columns: minmax(180px, .7fr) minmax(0, 1.65fr);
+  gap: clamp(16px, 3vw, 36px);
+  align-items: stretch;
+  margin-bottom: 12px;
+}
+.atlas-revenue-number {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-width: 0;
+  border-radius: 10px;
+  padding: clamp(16px, 2vw, 28px);
+  color: #f2edf0;
+  background: #312a35;
+}
+.atlas-revenue-number span { font-size: 15px; font-weight: 600; }
+.atlas-revenue-number strong {
+  margin: 9px 0 1px;
+  font: normal clamp(43px, 4.65vw, 72px)/1 var(--atlas-serif, Georgia, serif);
+  letter-spacing: -.05em;
+  font-variant-numeric: proportional-nums lining-nums;
+}
+.atlas-revenue-number b { font-size: 15px; font-weight: 500; color: #e4d4de; }
+.atlas-revenue-number p {
+  margin: 16px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #6c5e70;
+  font-size: 13px;
+  color: #e6dfe8;
+  line-height: 1.5;
+}
+.atlas-revenue-history { min-width: 0; align-self: center; }
+.atlas-revenue-axis, .atlas-revenue-controls, .atlas-revenue-gap { color: var(--secondary); font-size: 13px; }
+.atlas-revenue-axis { margin: 0 0 1px; }
+.atlas-revenue-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 8px;
+}
+.atlas-revenue-controls .data-segmented-control { flex-wrap: wrap; }
+.atlas-revenue-controls button { min-height: 32px; }
+.atlas-revenue-controls button[aria-pressed="true"] { color: var(--text); box-shadow: inset 0 -2px 0 var(--chart-1); }
+.atlas-revenue-gap { margin: 10px 0; }
+.atlas-revenue-source dl { display: flex; flex-wrap: wrap; gap: 10px 32px; }
+.atlas-revenue-source dt { color: var(--secondary); font-size: 12px; }
+.atlas-revenue-source dd { color: var(--text); font-size: 14px; margin: 3px 0 0; }
+.atlas-revenue-source p { font-size: 13px; line-height: 1.55; max-width: 95ch; }
+.atlas-revenue-source a { color: var(--text); text-underline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .atlas-revenue-number strong { animation: atlas-revenue-focus 180ms ease-out both; }
+  .atlas-revenue-history .recharts-bar-rectangle path { transition: fill 150ms ease-out; }
+  @keyframes atlas-revenue-focus { from { opacity: .8; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+}
+@media (max-width: 700px) {
+  .atlas-revenue-main { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .atlas-revenue-number { display: grid; grid-template-columns: auto 1fr; gap: 2px 16px; }
+  .atlas-revenue-number strong { grid-column: 1; grid-row: 1 / 3; margin: 0; align-self: center; }
+  .atlas-revenue-number span, .atlas-revenue-number b { grid-column: 2; }
+  .atlas-revenue-number p { grid-column: 1 / -1; margin-top: 6px; padding-top: 7px; }
+  .atlas-revenue-controls button { min-height: 38px; }
+}

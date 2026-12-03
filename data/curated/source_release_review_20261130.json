@@ -1,0 +1,672 @@
+{
+  "checked_on": "2026-11-30",
+  "review_window_start": "2026-11-24",
+  "review_window_end": "2026-11-30",
+  "scope": "Bounded official survey and trade-association release review and targeted recheck of changed source pages. Coverage is not exhaustive, and empty searches or partial listings do not prove there were no other releases.",
+  "numeric_observations_added": 0,
+  "annual_industry_observations_added": 0,
+  "national_observations_added": 0,
+  "genre_observations_added": 0,
+  "period_specific_context_values_recorded": 14,
+  "decision": "Record 14 explicitly published AAP Trade format amounts as monthly and cumulative context only. Existing annual, national and genre datasets remain unchanged. No annualization, interpolation, cross-vintage growth calculation, format summation, or country ranking is performed.",
+  "period_specific_trade_context": [
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Hardback",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 510.3,
+      "published_value": "$510.3 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > physical-format paragraph, Hardback amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Hardback",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 2600,
+      "published_value": "$2.6 billion",
+      "published_unit": "USD billion",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal billion; normalized value does not imply precision below USD 100 million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > physical-format paragraph, Hardback amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Paperback",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 370.3,
+      "published_value": "$370.3 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > physical-format paragraph, Paperback amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Paperback",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 2700,
+      "published_value": "$2.7 billion",
+      "published_unit": "USD billion",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal billion; normalized value does not imply precision below USD 100 million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > physical-format paragraph, Paperback amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Mass Market",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 5.5,
+      "published_value": "$5.5 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > physical-format paragraph, Mass Market amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Mass Market",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 32.4,
+      "published_value": "$32.4 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > physical-format paragraph, Mass Market amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Special Bindings",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 35.0,
+      "published_value": "$35.0 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > physical-format paragraph, Special Bindings amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Special Bindings",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 187.6,
+      "published_value": "$187.6 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > physical-format paragraph, Special Bindings amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Ebook",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 83.5,
+      "published_value": "$83.5 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > ebook and audio paragraph, Ebook amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Ebook",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 768.7,
+      "published_value": "$768.7 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > ebook and audio paragraph, Ebook amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Digital Audio",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 105.3,
+      "published_value": "$105.3 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > ebook and audio paragraph, Digital Audio amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Digital Audio",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 911.6,
+      "published_value": "$911.6 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > ebook and audio paragraph, Digital Audio amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Physical Audio",
+      "period_type": "month",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "value": 0.6,
+      "published_value": "approximately $600 thousand",
+      "published_unit": "USD thousand",
+      "published_decimal_places": 0,
+      "published_precision_note": "Approximate value explicitly reported by the source; normalized to USD million.",
+      "approximate": true,
+      "evidence_locator": "Trade (Consumer Books) Revenues > September > ebook and audio paragraph, Physical Audio amount."
+    },
+    {
+      "source_id": "aap_us_statshot_202609_release_20261124",
+      "source_url": "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/",
+      "publication_date": "2026-11-24",
+      "publication_datetime": "2026-11-24T16:42:41+00:00",
+      "observation_year": 2026,
+      "report_vintage": "September 2026 StatShot, released 24 November 2026",
+      "geography": "United States sales reported by publishing houses",
+      "population": "Participating U.S. publishing houses; StatShot panel covers more than 1,417 publishers and participation may fluctuate. Not a household or listener survey.",
+      "denominator": "Not applicable to an absolute revenue amount; reporting universe is the participating publisher panel.",
+      "recall_period": "Not applicable; financial reporting period specified by period_start and period_end.",
+      "measure": "Net publisher revenue",
+      "industry_scope": "Trade (Consumer Books) only; not total publishing, retail consumer spending, or a national audience measure.",
+      "unit": "USD million",
+      "currency": "USD",
+      "accepted_use": "Dated period-specific trade context in this review receipt only; not an annual dashboard observation.",
+      "vintage_caveats": "Panel membership and publisher restatements can differ between reports. Preserve this report vintage and do not calculate growth across independent releases.",
+      "methodology_locator": "AAP StatShot, final three methodology paragraphs after Education Materials.",
+      "format": "Physical Audio",
+      "period_type": "year_to_date",
+      "period_start": "2026-01-01",
+      "period_end": "2026-09-30",
+      "value": 4.1,
+      "published_value": "$4.1 million",
+      "published_unit": "USD million",
+      "published_decimal_places": 1,
+      "published_precision_note": "Reported to one decimal USD million.",
+      "approximate": false,
+      "evidence_locator": "Trade (Consumer Books) Revenues > Year-to-date > ebook and audio paragraph, Physical Audio amount."
+    }
+  ],
+  "source_note_suggestion": "AAP released September and January to September 2026 Trade publisher revenue on 24 November. Digital audio was USD 105.3 million for September and USD 911.6 million for the first nine months. These period-specific amounts do not provide an annual 2026 observation and retain the release panel and restatement caveats.",
+  "reviewed_sources": [
+    {
+      "source_ids": [
+        "aap_us_annual"
+      ],
+      "urls": [
+        "https://publishers.org/news/",
+        "https://publishers.org/news/aap-september-2026-statshot-report-publishing-revenue-up-9-5-in-september-and-6-4-year-to-date/"
+      ],
+      "evidence_locator": "Dated news list; exact 24 November release heading, Trade September and Year-to-date paragraphs, and final StatShot methodology paragraphs.",
+      "decision": "New 24 November release reviewed. Its 14 explicit Trade format amounts are recorded as September and January to September context only. Existing annual values and annual 2026 gap remain unchanged."
+    },
+    {
+      "source_ids": [
+        "apa_us_sales"
+      ],
+      "urls": [
+        "https://www.audiopub.org/surveys"
+      ],
+      "evidence_locator": "SALES & CONSUMER DATA, 5 June 2026 release; February 2026 consumer survey methods.",
+      "decision": "Latest located release remains 5 June 2026, reporting 2025 sales of USD 2.43 billion. The 63% past-year and 35% past-month measures describe audiobook listeners, not all adults. No new compatible wave accepted."
+    },
+    {
+      "source_ids": [
+        "uk_pa_annual"
+      ],
+      "urls": [
+        "https://www.publishers.org.uk/news/",
+        "https://www.publishers.org.uk/publishing-reaches-highest-ever-revenue-in-2025/"
+      ],
+      "evidence_locator": "Dated news cards, 24 and 23 November Oak judicial-review news; 3 June annual 2025 revenue release.",
+      "decision": "Latest November news concerns litigation, not a new monetary or audience result. Prior annual vintage break remains."
+    },
+    {
+      "source_ids": [
+        "fep_europe"
+      ],
+      "urls": [
+        "https://fep-fee.eu/",
+        "https://fep-fee.eu/European-Book-Publishing-Statistics-2025-2026"
+      ],
+      "evidence_locator": "Homepage dated news; 2025/2026 statistical page, turnover, market-estimate and format-share paragraphs.",
+      "decision": "Europe aggregate still lacks an exact publication date. Prior excluded status preserved; no country series or calculated audiobook revenue added."
+    },
+    {
+      "source_ids": [
+        "swedish_publishers_association"
+      ],
+      "urls": [
+        "https://forlaggare.se/"
+      ],
+      "evidence_locator": "Current text response consists of request-verification message.",
+      "decision": "Retrieval incomplete. Do not infer absence of releases from this response or replace validated prior data."
+    },
+    {
+      "source_ids": [
+        "finnish_publishers_association"
+      ],
+      "urls": [
+        "https://kustantajat.fi/tilastot"
+      ],
+      "evidence_locator": "Annual and quarterly publication links; methods warning under the statistical releases.",
+      "decision": "Annual 2025 and cumulative Q1 to Q3 2026 remain latest located. Annual and quarterly collections differ and cannot be joined as compatible observations. Prior unresolved audiobook HTML/export discrepancy remains excluded."
+    },
+    {
+      "source_ids": [
+        "danish_publishers_association"
+      ],
+      "urls": [
+        "https://www.danskeforlag.dk/"
+      ],
+      "evidence_locator": "Latest dated homepage entries, 12 November VAT policy and 10 November licensing.",
+      "decision": "No new compatible numerical release found in this bounded listing review."
+    },
+    {
+      "source_ids": [
+        "norwegian_publishers_association"
+      ],
+      "urls": [
+        "https://forleggerforeningen.no/nyhetsarkiv/",
+        "https://forleggerforeningen.no/bransjefakta/rapporter/",
+        "https://forleggerforeningen.no/nyhetsarkiv/tre-av-fire-foreldre-leser-for-barna-sine/"
+      ],
+      "evidence_locator": "Dated archive; full reader-report index; 2 July 2026 article and its methods and reading-to-children paragraphs.",
+      "decision": "Full reader-report index still lists 2024 and 2022. Older 2026 parent-reading article does not establish a new standalone audiobook measure or fully specified national annual row. No derived reader rate imported."
+    },
+    {
+      "source_ids": [
+        "booknet_canada_leisure"
+      ],
+      "urls": [
+        "https://booknetcanada.ca/research-archive/"
+      ],
+      "evidence_locator": "Research archive, Canadian Leisure & Reading Study 2025 dated 5 May 2026; recent 2026 research and blog cards.",
+      "decision": "Latest annual wave located remains 2025. No new compatible genre-prevalence wave located."
+    },
+    {
+      "source_ids": [
+        "nordicom_mediebarometern"
+      ],
+      "urls": [
+        "https://www.nordicom.gu.se/sv/fakta-analys/mediebarometern"
+      ],
+      "evidence_locator": "Mediebarometern 2025 publication and methods paragraphs, release 5 May 2026.",
+      "decision": "2025 average-day observations remain latest located. No 2026 observation inferred from the current page check."
+    },
+    {
+      "source_ids": [
+        "cnl_france_reading"
+      ],
+      "urls": [
+        "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025"
+      ],
+      "evidence_locator": "Sixth biennial Ipsos report dated 8 April 2025 and method description.",
+      "decision": "No new wave established. Retain original PDF n=1,001 rather than the rounded landing-page sample and preserve past-year versus ever-audiobook definitions."
+    },
+    {
+      "source_ids": [
+        "kvb_netherlands_sales"
+      ],
+      "urls": [
+        "https://kvbboekwerk.nl/monitor/markt/verkoopcijfers-2025"
+      ],
+      "evidence_locator": "Page dated 22 January 2026 with February ebook addition notice; general-book retail total and sales-composition sections.",
+      "decision": "Same annual 2025 release. Genre sales-unit mix is not reader genre preference. No new compatible observation added."
+    },
+    {
+      "source_ids": [
+        "statcan_ca_publishers"
+      ],
+      "urls": [
+        "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110020001",
+        "https://www150.statcan.gc.ca/n1/tbl/csv/21100200-eng.zip"
+      ],
+      "evidence_locator": "Table 21-10-0200-01 release-date and date-modified fields; complete official CSV, vector v107640002, Canada, Book publishers [513130], Operating revenue, Dollars, scalar Millions.",
+      "decision": "Canonical automated HTML check returned 403; cached web table scaffold shows release 5 February 2026 and modified 24 November 2026, not a new wave. Root independently recovered official CSV on 30 November and confirmed 2022=1649.1 and 2024=1700.7 CAD million. Existing figures preserved with no numeric revisions.",
+      "supplementary_verification": {
+        "verified_by": "coordinating refresh task",
+        "http_status": 200,
+        "content_type": "application/zip",
+        "sha256": "62521d4e5b233a733a8c5b97d2dab18d3b5be154cdb2f413152e5f03218a2da1",
+        "csv_vector": "v107640002",
+        "value_status": "blank, not suppressed",
+        "decimals": 1,
+        "scope": "Canada; Book publishers [513130]; Operating revenue; UOM Dollars; scalar Millions",
+        "verified_values": [
+          {
+            "observation_year": 2022,
+            "value": 1649.1,
+            "unit": "CAD million"
+          },
+          {
+            "observation_year": 2024,
+            "value": 1700.7,
+            "unit": "CAD million"
+          }
+        ]
+      }
+    },
+    {
+      "source_ids": [
+        "aie_italy"
+      ],
+      "urls": [
+        "https://www.aie.it/"
+      ],
+      "evidence_locator": "Dated homepage cards, 26 November foreign-rights announcement and digital-textbook policy; 27 and 29 November event news.",
+      "decision": "Rights exports, events and price policy are not new annual retail revenue or audiobook reach. Existing first-nine-month 2026 retail context remains period-specific."
+    },
+    {
+      "source_ids": [
+        "pew_formats"
+      ],
+      "urls": [
+        "https://www.pewresearch.org/chart/print-books-still-dominate-in-the-u-s-but-use-of-e-books-and-audiobooks-has-grown-over-the-past-decade/"
+      ],
+      "evidence_locator": "Chart dated 9 April 2026; accessible data table, row 2025: print 64%, ebook 31%, audiobook 26%; Oct. 6 to 16, 2025 fieldwork and mode-change note.",
+      "decision": "Cached official web result explicitly retains all three 2025 values and definitions. New 403 from the live automated source check remains a retrieval failure; the cached alternate reader does not prove origin recovery. No data changes.",
+      "retrieval_state": "Live automatic origin check 403; alternate official web result crawled three days before review."
+    },
+    {
+      "source_ids": [
+        "inegi_molec"
+      ],
+      "urls": [
+        "https://www.inegi.org.mx/programas/molec/2025/"
+      ],
+      "evidence_locator": "Program landing page returned no readable text through web adapter.",
+      "decision": "No new or unchanged PDF claim made from the blank JavaScript landing. Preserve previously validated 18 November release and observations."
+    },
+    {
+      "source_ids": [
+        "ssb_norwegian_media_barometer"
+      ],
+      "urls": [
+        "https://www.ssb.no/kultur-og-fritid/tids-og-mediebruk/statistikk/norsk-mediebarometer"
+      ],
+      "evidence_locator": "Updated 12 May 2026; 2025 tables and age/method notes.",
+      "decision": "2025 remains latest located annual average-day data. Broad audio-media category includes music and podcasts and is excluded from audiobook reach. From 2022 the population age 9+ has no upper age limit."
+    },
+    {
+      "source_ids": [
+        "jim_de_2026"
+      ],
+      "urls": [
+        "https://www.lfk.de/fileadmin/PDFs/Publikationen/Studien/JIM-Studie/jim-studie-2026.pdf",
+        "https://www.lfk.de/forschung/mediennutzungsstudien/jim-studie-2026"
+      ],
+      "evidence_locator": "Landing introductory paragraph dates publication 13 November 2026; printed p.2/PDF index 3 methods; printed pp.16 to 18/PDF indices 17 to 19 reading question, chart labels and ebook prose; printed p.21/PDF index 22 combined radio-play/audiobook measure.",
+      "decision": "Byte-change alert followed by current original PDF text and chart-label recheck. Print 31% and ebook 10% still match the reviewed 2026 values. German-speaking youth age 12 to 19, n=1,200; fieldwork 27 May to 6 July; 50:50 CATI/CAWI, weighted age/gender and federal state. Usual leisure frequency, daily or several times weekly, is not annual adult reach. Print excludes school reading. Combined radio plays/audiobooks remains excluded. No new or revised observations accepted.",
+      "visual_validation_limit": "Web PDF screenshot calls returned citation text without an inspectable image through the adapter. Existing original chart review is retained; current text/labels and methods match. A local direct PDF request could not resolve the host in the restricted network. No claim of current byte identity."
+    }
+  ],
+  "documented_not_imported": [
+    {
+      "source_url": "https://fep-fee.eu/European-Book-Publishing-Statistics-2025-2026",
+      "reason": "Exact publication date remains absent. Europe aggregate, approximate market estimate and underestimated audio share cannot be imported as a new country observation or used to calculate audio revenue."
+    },
+    {
+      "source_url": "https://forleggerforeningen.no/nyhetsarkiv/tre-av-fire-foreldre-leser-for-barna-sine/",
+      "publication_date": "2026-07-02",
+      "reason": "Older partial 2026 survey report has parent-specific measures and qualitative audiobook context. Exact eligibility and recall for a national book-reading measure are not fully established by this article. No complement or audiobook rate derived."
+    },
+    {
+      "source_url": "https://www.aie.it/",
+      "publication_date": "2026-11-26",
+      "reason": "Foreign-rights export headline concerns 2025 licensing, not a measured national genre preference, reading rate or audiobook/annual retail revenue. Full original methods not validated for a numeric extract."
+    }
+  ],
+  "retrieval_limits": [
+    "Two date/domain-focused Firecrawl searches returned no web results and were reported as missing useful official coverage. Empty results were not interpreted as no new evidence; direct official indexes and releases were then read.",
+    "Firecrawl live scrapes with maxAge=0 validated AAP news and exact release, APA surveys, UK PA news and FEP homepage. Normal official web retrieval was used for remaining bounded checks to conserve the shared provider quota. No Firecrawl quota error occurred in this review.",
+    "Swedish association response was a request-verification page; INEGI landing produced no readable text. Neither is evidence of an unchanged source.",
+    "Pew alternate web retrieval is cached and does not resolve the new live 403. Statistics Canada official ZIP recovery and unchanged value validation are documented separately from the canonical HTML 403 and earlier HTTP 200 outage body.",
+    "JIM current PDF text and method labels match existing reviewed observations; screenshot adapter did not expose inspectable images. Existing chart review is preserved and no numeric change was accepted."
+  ],
+  "provenance_policy": "Publication dates remain separate from observation years. Public release context is kept separate from annual data, population survey measures and company-specific data. Parent/brand overlap and broader audio exclusions remain in place."
+}
