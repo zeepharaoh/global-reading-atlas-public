@@ -1,0 +1,245 @@
+{
+  "reviewed_on": "2026-12-07",
+  "review_window_start": "2026-12-01",
+  "review_window_end": "2026-12-07",
+  "scope": "Review of official platform and library disclosures for 1 to 7 December 2026, plus four earlier annual circulation releases newly reviewed for format-specific lending. The company register retains separate publication dates and observation periods.",
+  "company_registry_rows_added": 0,
+  "company_registry_ids_added": [],
+  "company_registry_ids_updated": [
+    "overdrive_libby",
+    "spotify"
+  ],
+  "company_registry_row_count": 29,
+  "annual_industry_rows_added": 0,
+  "national_observations_added": 0,
+  "numeric_observations_added": 8,
+  "source_references_additions": {
+    "overdrive_libby": [
+      "https://company.overdrive.com/2023/01/06/overdrive-releases-2022-digital-book-circulation-data-and-highlights/",
+      "https://company.overdrive.com/2024/01/04/libraries-achieve-record-breaking-circulation-of-digital-media-in-2023/",
+      "https://company.overdrive.com/2025/01/27/libraries-break-digital-lending-records-in-2024-with-over-739-million-checkouts/",
+      "https://company.overdrive.com/2026/01/21/libraries-break-digital-lending-records-in-2025-with-over-820-million-checkouts-and-over-1-billion-minutes-streamed/"
+    ],
+    "spotify": [
+      "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+    ]
+  },
+  "material_updates_additions": [
+    {
+      "company_id": "overdrive_libby",
+      "reviewed_on": "2026-12-07",
+      "date": "2023-01-06",
+      "publication_date": "2023-01-06",
+      "observation_year": 2022,
+      "category": "Annual library and school network circulation by book format",
+      "fact": "OverDrive reported 191 million audiobook checkouts and 331 million ebook checkouts across its global library and school network in 2022.",
+      "url": "https://company.overdrive.com/2023/01/06/overdrive-releases-2022-digital-book-circulation-data-and-highlights/",
+      "evidence_locator": "2022 digital book lending records from the OverDrive global network, under Total digital checkouts from libraries and schools, the Ebooks borrowed and Audiobooks borrowed bullets.",
+      "report_vintage": "OverDrive annual circulation release published 2023-01-06. Values are as published in that release.",
+      "geography": "Worldwide across participating OverDrive institutions. No individual country total is given for either format.",
+      "population": "Ebook and audiobook borrowing transactions reported through the OverDrive library and school network. A borrower can generate multiple transactions.",
+      "recall_period": "Calendar year 2022, administrative circulation records.",
+      "format_scope": "Ebook and audiobook borrowing counted separately. Magazines, aggregate digital checkouts and Kanopy video are excluded.",
+      "unit": "Million checkouts",
+      "period_metrics": [
+        {
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "metric": "Ebook checkouts",
+          "value": 331,
+          "unit": "million checkouts"
+        },
+        {
+          "period_start": "2022-01-01",
+          "period_end": "2022-12-31",
+          "metric": "Audiobook checkouts",
+          "value": 191,
+          "unit": "million checkouts"
+        }
+      ],
+      "status": "Company-reported circulation. Network coverage can change by release. Growth across vintages, unique borrowers, listening hours and country reach were not calculated."
+    },
+    {
+      "company_id": "overdrive_libby",
+      "reviewed_on": "2026-12-07",
+      "date": "2024-01-04",
+      "publication_date": "2024-01-04",
+      "observation_year": 2023,
+      "category": "Annual library and school network circulation by book format",
+      "fact": "OverDrive reported 235 million audiobook checkouts and 370 million ebook checkouts across its global library and school network in 2023.",
+      "url": "https://company.overdrive.com/2024/01/04/libraries-achieve-record-breaking-circulation-of-digital-media-in-2023/",
+      "evidence_locator": "2023 digital lending records from the OverDrive global network, under Total digital checkouts from libraries and schools, the Ebooks borrowed and Audiobooks borrowed bullets.",
+      "report_vintage": "OverDrive annual circulation release published 2024-01-04. Values are as published in that release.",
+      "geography": "Worldwide across participating OverDrive institutions. No individual country total is given for either format.",
+      "population": "Ebook and audiobook borrowing transactions reported through the OverDrive library and school network. A borrower can generate multiple transactions.",
+      "recall_period": "Calendar year 2023, administrative circulation records.",
+      "format_scope": "Ebook and audiobook borrowing counted separately. Magazines, aggregate digital checkouts and Kanopy video are excluded.",
+      "unit": "Million checkouts",
+      "period_metrics": [
+        {
+          "period_start": "2023-01-01",
+          "period_end": "2023-12-31",
+          "metric": "Ebook checkouts",
+          "value": 370,
+          "unit": "million checkouts"
+        },
+        {
+          "period_start": "2023-01-01",
+          "period_end": "2023-12-31",
+          "metric": "Audiobook checkouts",
+          "value": 235,
+          "unit": "million checkouts"
+        }
+      ],
+      "status": "Company-reported circulation. Network coverage can change by release. Growth across vintages, unique borrowers, listening hours and country reach were not calculated."
+    },
+    {
+      "company_id": "overdrive_libby",
+      "reviewed_on": "2026-12-07",
+      "date": "2025-01-27",
+      "publication_date": "2025-01-27",
+      "observation_year": 2024,
+      "category": "Annual library and school network circulation by book format",
+      "fact": "OverDrive reported 278.3 million audiobook checkouts and 366.2 million ebook checkouts across its global library and school network in 2024.",
+      "url": "https://company.overdrive.com/2025/01/27/libraries-break-digital-lending-records-in-2024-with-over-739-million-checkouts/",
+      "evidence_locator": "2024 digital lending records from the OverDrive global network, under Total digital checkouts from libraries and schools, the Ebooks borrowed and Audiobooks borrowed bullets.",
+      "report_vintage": "OverDrive annual circulation release published 2025-01-27. Values are as published in that release.",
+      "geography": "Worldwide across participating OverDrive institutions. No individual country total is given for either format.",
+      "population": "Ebook and audiobook borrowing transactions reported through the OverDrive library and school network. A borrower can generate multiple transactions.",
+      "recall_period": "Calendar year 2024, administrative circulation records.",
+      "format_scope": "Ebook and audiobook borrowing counted separately. Magazines, aggregate digital checkouts and Kanopy video are excluded.",
+      "unit": "Million checkouts",
+      "period_metrics": [
+        {
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "metric": "Ebook checkouts",
+          "value": 366.2,
+          "unit": "million checkouts"
+        },
+        {
+          "period_start": "2024-01-01",
+          "period_end": "2024-12-31",
+          "metric": "Audiobook checkouts",
+          "value": 278.3,
+          "unit": "million checkouts"
+        }
+      ],
+      "status": "Company-reported circulation. Network coverage can change by release. Growth across vintages, unique borrowers, listening hours and country reach were not calculated."
+    },
+    {
+      "company_id": "overdrive_libby",
+      "reviewed_on": "2026-12-07",
+      "date": "2026-01-21",
+      "publication_date": "2026-01-21",
+      "observation_year": 2025,
+      "category": "Annual library and school network circulation by book format",
+      "fact": "OverDrive reported 315.9 million audiobook checkouts and 379.4 million ebook checkouts across its global library and school network in 2025.",
+      "url": "https://company.overdrive.com/2026/01/21/libraries-break-digital-lending-records-in-2025-with-over-820-million-checkouts-and-over-1-billion-minutes-streamed/",
+      "evidence_locator": "2025 digital lending records from the Libby and Sora global network, under Total digital checkouts from libraries and schools, the Ebooks borrowed and Audiobooks borrowed bullets.",
+      "report_vintage": "OverDrive annual circulation release published 2026-01-21. Values are as published in that release.",
+      "geography": "Worldwide across participating OverDrive institutions. No individual country total is given for either format.",
+      "population": "Ebook and audiobook borrowing transactions reported through the OverDrive library and school network. A borrower can generate multiple transactions.",
+      "recall_period": "Calendar year 2025, administrative circulation records.",
+      "format_scope": "Ebook and audiobook borrowing counted separately. Magazines, aggregate digital checkouts and Kanopy video are excluded.",
+      "unit": "Million checkouts",
+      "period_metrics": [
+        {
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "metric": "Ebook checkouts",
+          "value": 379.4,
+          "unit": "million checkouts"
+        },
+        {
+          "period_start": "2025-01-01",
+          "period_end": "2025-12-31",
+          "metric": "Audiobook checkouts",
+          "value": 315.9,
+          "unit": "million checkouts"
+        }
+      ],
+      "status": "Company-reported circulation. Network coverage can change by release. Growth across vintages, unique borrowers, listening hours and country reach were not calculated."
+    },
+    {
+      "company_id": "spotify",
+      "reviewed_on": "2026-12-07",
+      "date": "2026-12-02",
+      "publication_date": "2026-12-02",
+      "observation_year": 2026,
+      "category": "Company audiobook title charts",
+      "fact": "Spotify placed Yesteryear by Caro Claire Burke first on both its global and US audiobook lists in its 2026 Wrapped release.",
+      "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+      "evidence_locator": "2026 Wrapped global top lists, Top Audiobooks globally, item 1. 2026 Wrapped U.S. top lists, Top Audiobooks in the U.S., item 1.",
+      "report_vintage": "Spotify 2026 Wrapped, published 2 December 2026.",
+      "geography": "Spotify global and US charts. The US is included in the global scope.",
+      "population": "Audiobook activity used for the two Spotify title charts. The number of listeners and the ranking denominator are undisclosed.",
+      "recall_period": "2026 Wrapped reporting window through publication. The release does not give the precise start or cutoff for these aggregate audiobook rankings.",
+      "format_scope": "Spotify audiobook titles only.",
+      "unit": "Ordinal title position as published",
+      "quantitative_status": "Qualitative register context. No listener count or genre share is provided.",
+      "status": "Title ranks cannot measure the national listener population or genre shares. No Spotify-wide user counts assigned to audiobooks."
+    }
+  ],
+  "previous_company_registry_rows": {
+    "overdrive_libby": {
+      "company_id": "overdrive_libby",
+      "company": "OverDrive / Libby",
+      "parent_company": "KKR investment funds",
+      "formats": "Ebook; Audiobook",
+      "business_model": "Library and school digital licensing; patron borrowing through Libby",
+      "geographic_scope": "International library and school distribution; institutional eligibility determines patron access",
+      "public_data_status": "Public service information documented",
+      "source_url": "https://company.overdrive.com/2026/06/23/overdrive-appoints-marc-debevoise-chief-executive-officer/",
+      "reviewed_on": "2026-11-09",
+      "notes": "Official releases document KKR's acquisition of OverDrive and OverDrive's acquisition of divibib. Libby is an OverDrive app. The Onleihe inventory entry overlaps with OverDrive ownership. Loans and registered library patrons use different measures from paying subscribers."
+    },
+    "spotify": {
+      "company_id": "spotify",
+      "company": "Spotify",
+      "parent_company": "",
+      "formats": "Audiobook; Print",
+      "business_model": "Premium audiobook listening allowances; audiobook purchases and add-ons; print referral commerce",
+      "geographic_scope": "Audiobooks in selected markets with access terms varying by country; wider rollout announced for end of 2026; print purchases via partner in US and UK",
+      "public_data_status": "Public reporting documented",
+      "source_url": "https://investors.spotify.com/financials/default.aspx",
+      "reviewed_on": "2026-11-20",
+      "notes": "Country storefronts confirm audiobook offers in ten of the announced expansion markets. The review records advertised access and the review date. Exact launch dates and the full rollout are unverified. Print means purchases through Bookshop.org. Group music and podcast metrics cover a broader service than audiobooks. The 18 November expansion of author creation tools changes creator eligibility, not the verified consumer listening footprint."
+    }
+  },
+  "other_release_reviews": [
+    {
+      "company_id": "nextory",
+      "url": "https://www.konkurrensverket.se/konkurrens/tillsyn-arenden-och-beslut/arendelista/bonnier-books-group-holding-ab-och-nextory-ab/",
+      "evidence_locator": "Case 697/2026, decision dated 10 November 2026 and Status field.",
+      "decision": "The regulator lists the investigation as ongoing and a decision deadline of 24 March 2027. Completed control by Bonnier remains unverified."
+    },
+    {
+      "company_id": "nextory",
+      "url": "https://press.nextory.com/pressreleases/saa-laeste-och-lyssnade-svenskarna-2026-laeckberg-och-mcfadden-i-topp-dagspoeket-favorit-bland-barnen-3485620",
+      "evidence_locator": "Search result for a 3 December 2026 Swedish title list; dated release unavailable on direct retrieval.",
+      "decision": "Direct retrieval of the press item returned a missing page. No newly extracted ranks, shares or hours."
+    },
+    {
+      "company_id": "bookbeat",
+      "url": "https://www.mynewsdesk.com/bookbeat",
+      "evidence_locator": "Latest news, 26 October 2026 results and 15 September cumulative reading/listening release.",
+      "decision": "Retrieved listing again shows already reviewed company figures. Cumulative combined reading and listening hours were excluded from audiobook-only measures."
+    },
+    {
+      "company_id": "storytel_group",
+      "url": "https://www.storytelgroup.com/en/newsroom/press-releases/",
+      "evidence_locator": "Latest retrieved regulatory entries dated 30 November, week 48 repurchases and share/vote count.",
+      "decision": "Share transactions contain no book format usage or comparable country revenue."
+    },
+    {
+      "company_id": "rakuten_kobo",
+      "url": "https://www.kobo.com/news/",
+      "evidence_locator": "News Releases, November 12 and 11 entries, CloudLibrary partnership and Kobo Plus country launches.",
+      "decision": "The retrieved news listing included the previously reviewed announcements. The listing may lag new material."
+    }
+  ],
+  "retrieval_limits": [
+    "This review covers the named releases and listings. Search and listing omissions cannot establish that no further company disclosures exist."
+  ]
+}

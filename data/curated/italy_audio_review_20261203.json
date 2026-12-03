@@ -1,0 +1,60 @@
+{
+  "reviewed_on": "2026-12-03",
+  "status": "Accepted 2024 listening observation after independent visual review",
+  "country_iso3": "ITA",
+  "source_id": "aie_it_audio_listening_2024",
+  "title": "Audiolibri e podcast. Dalle voci all’acquisto del libro",
+  "provider": "Associazione Italiana Editori / Pepe Research",
+  "observation_year": 2024,
+  "publication_date": "2024-12-04",
+  "report_vintage": "4 December 2024 public presentation",
+  "source_url": "https://www.aie.it/Cosafacciamo/Studiericerche/Approfondimento.aspx?MDId=17800&Skeda=MODIF105-10142-2024.12.4",
+  "attachment_url": "https://www.aie.it/Portals/_default/Skede/Allegati/Skeda105-10142-2024.12.4/Audiolibri%20e%20podcast_protetto.pdf",
+  "retrieval_note": "The public attachment was retrieved by first visiting the official study page, retaining its normal cookie and following its generated PDF link. A bare attachment request returned 404; no login or paywall was used.",
+  "retrieved_pdf_sha256": "979b72b5047cc90532f6ae9311d852894ee66c64a6d45656629853f3457b4429",
+  "retrieved_pdf_bytes": 813733,
+  "geography": "Italy",
+  "population": "Italian population age 15-74, described as representative by AIE/Pepe Research",
+  "denominator": "Italian population age 15-74; full 2024 survey sample n=4,014; item-valid n not separately published",
+  "recall_period": "Past 12 months before the survey; at least part of an audiobook",
+  "measure": "Self-reported audiobook listening, including partial listening",
+  "value": 14,
+  "unit": "percent of population age 15-74",
+  "weighting": "Not stated; source describes representative sample only",
+  "sample_n": 4014,
+  "item_valid_n": null,
+  "fieldwork_dates": null,
+  "evidence_locator": "Audiolibri e podcast. Dalle voci all’acquisto del libro: PDF p.4 audiobook chart and question; p.2 methods; p.1 dated 4 December 2024",
+  "visual_validation": [
+    "PDF p.2 methods image inspected",
+    "PDF p.4 chart and question image inspected"
+  ],
+  "accepted_rows": [
+    {
+      "country_iso3": "ITA",
+      "country": "Italy",
+      "year": 2024,
+      "participation": 14.0,
+      "denominator": "Italian population age 15-74; full 2024 survey sample n=4,014; item-valid n not separately published",
+      "population": "Italian population age 15-74, described as representative by AIE/Pepe Research",
+      "period": "Past 12 months before the survey; at least part of an audiobook",
+      "comparison_group": "Italy AIE past-year audiobook listening, age 15-74",
+      "source_id": "aie_it_audio_listening_2024",
+      "source_url": "https://www.aie.it/Cosafacciamo/Studiericerche/Approfondimento.aspx?MDId=17800&Skeda=MODIF105-10142-2024.12.4",
+      "evidence_locator": "Audiolibri e podcast. Dalle voci all’acquisto del libro: PDF p.4 audiobook chart and question; p.2 methods; p.1 dated 4 December 2024",
+      "sample_size": 4014,
+      "notes": "Reviewed 3 December 2026. AIE/Pepe Research public presentation dated 4 December 2024. Methods p.2 describes a 2024 survey sample of 4,014 people representative of Italians age 15-74. PDF p.4 separately reports audiobook listening in the previous 12 months, including partial books; paper books, ebooks and podcasts are not included in this audiobook percentage. The precise fieldwork dates, item-valid n, sampling frame, mode and weighting procedure are not published in the 12-page presentation. Representative is the source description, not an independently verified weighting claim. Projected listener totals are not imported. Earlier 2022 and 2023 chart values are available in this vintage but are not accepted here pending separate historical-method review. No growth or country ranking is derived."
+    }
+  ],
+  "excluded_context": {
+    "2022_percent": 16,
+    "2023_percent": 15,
+    "reason": "Historical chart values verified on p.4; not proposed for import until historical-method comparability is reviewed. Projected population totals and podcast statistics also excluded."
+  },
+  "limitations": [
+    "Exact fieldwork dates, mode, sampling frame, weighting procedure and item-valid n unpublished in the reviewed presentation.",
+    "Not a company subscriber count, platform market share, purchase percentage or revenue figure.",
+    "Do not combine with Audible broad-audio media statistics or listener genre preferences.",
+    "No calculated growth and no comparison of raw national percentages across incompatible surveys."
+  ]
+}

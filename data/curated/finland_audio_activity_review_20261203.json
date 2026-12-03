@@ -1,0 +1,155 @@
+{
+  "reviewed_on": "2026-12-03",
+  "status": "Accepted only in separate audiobook_activity table; not pure listening reach",
+  "source_id": "statfin_sutivi_audio",
+  "provider": "Statistics Finland",
+  "title": "StatFin 13ud: Use of information and communications technology by individuals by gender and age group",
+  "source_url": "https://pxdata.stat.fi/PXWeb/pxweb/en/StatFin/StatFin__sutivi/13ud.px",
+  "api_url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/sutivi/13ud.px",
+  "methods_url": "https://stat.fi/en/documentation/documentation-of-statistics/sutivi",
+  "observation_years": [
+    2022,
+    2023,
+    2024
+  ],
+  "publication_date": "2026-11-27",
+  "publication_date_meaning": "Current official table vintage update, not original first-publicationdate of historical observations",
+  "report_vintage": "StatFin 13ud updated2026-11-27T06:00:00Z",
+  "query": {
+    "query": [
+      {
+        "code": "timeperiod_y",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "2022",
+            "2023",
+            "2024",
+            "2025",
+            "2026"
+          ]
+        }
+      },
+      {
+        "code": "sukupuoli_9_20180101",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "SSS"
+          ]
+        }
+      },
+      {
+        "code": "ika_10v_15_20221116",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "SSS"
+          ]
+        }
+      },
+      {
+        "code": "contentscode",
+        "selection": {
+          "filter": "item",
+          "values": [
+            "iutbook"
+          ]
+        }
+      }
+    ],
+    "response": {
+      "format": "json-stat2"
+    }
+  },
+  "response_sha256": "f8cc6404c3b86ecbabd38ea7ca7befa1166c2db77db1e49470c7bbec06982662",
+  "metadata_sha256": "06f4a4157f7892bff2d4aedf4f47f2a5675a2c2bdcc9602a1431682736e839f4",
+  "geography": "Whole of Finland",
+  "population": "Population age 16-89 permanently residing in Finland; whole-country weighted sample survey",
+  "denominator": "All persons age 16-89 permanently residing in Finland; weighted population percentage",
+  "recall_period": "Past 3 months before data collection; listened to or downloaded audiobooks",
+  "unit": "percent of people age 16-89",
+  "rounding": "Official whole percent, decimals0",
+  "method_locators": {
+    "population": "SIMS3.3,3.6,3.7",
+    "sampling_and_weights": "SIMS18.1 and18.5",
+    "recall": "Exact APIcontentlabel iutbook; SIMS5",
+    "sample": "SIMS18.1 explicitly describes2024fullsurvey sample, not question-validn"
+  },
+  "sample_n_by_year": {
+    "2022": null,
+    "2023": null,
+    "2024": 3524
+  },
+  "weighting": "Population nonresponse weights by sex, age, education, native language, region, municipalitytype",
+  "accepted_rows": [
+    {
+      "country_iso3": "FIN",
+      "country": "Finland",
+      "year": 2022,
+      "participation": 25.0,
+      "denominator": "All persons age 16-89 permanently residing in Finland; weighted population percentage",
+      "population": "Population age 16-89 permanently residing in Finland; whole-country weighted sample survey",
+      "period": "Past 3 months before data collection; listened to or downloaded audiobooks",
+      "comparison_group": "Finland past-three-month audiobook listening or downloading, age 16-89",
+      "source_id": "statfin_sutivi_audio",
+      "source_url": "https://pxdata.stat.fi/PXWeb/pxweb/en/StatFin/StatFin__sutivi/13ud.px",
+      "evidence_locator": "StatFin 13ud; contentscode=iutbook; sukupuoli_9_20180101=SSS; ika_10v_15_20221116=SSS; timeperiod_y=2022. Current table updated 27 November 2026. Methods SIMS3.3,3.6,3.7,18.1,18.5.",
+      "sample_size": "",
+      "notes": "Reviewed 3 December 2026. Official StatFin 13ud iutbook, total gender, total age. Historical values use the current 27 November 2026 table vintage, not assumed original publication dates. The question combines listening and downloading audiobooks; it does not measure completed listening, subscriptions or annual participation. SIMS methods define permanently resident people 16-89, whole Finland, population-register random sample, mixed online/telephone collection, and nonresponse weights by sex, age, education, language, region and municipality type. Methods explicitly give2024full respondent n=3524 (gross 6500,response 54.5%); valid question-specific n and iutbook sampling error are not published. Never apply the 2024 sample to earlier years. API2025/2026 entries are null with.....=not asked. No growth or country ranking derived."
+    },
+    {
+      "country_iso3": "FIN",
+      "country": "Finland",
+      "year": 2023,
+      "participation": 26.0,
+      "denominator": "All persons age 16-89 permanently residing in Finland; weighted population percentage",
+      "population": "Population age 16-89 permanently residing in Finland; whole-country weighted sample survey",
+      "period": "Past 3 months before data collection; listened to or downloaded audiobooks",
+      "comparison_group": "Finland past-three-month audiobook listening or downloading, age 16-89",
+      "source_id": "statfin_sutivi_audio",
+      "source_url": "https://pxdata.stat.fi/PXWeb/pxweb/en/StatFin/StatFin__sutivi/13ud.px",
+      "evidence_locator": "StatFin 13ud; contentscode=iutbook; sukupuoli_9_20180101=SSS; ika_10v_15_20221116=SSS; timeperiod_y=2023. Current table updated 27 November 2026. Methods SIMS3.3,3.6,3.7,18.1,18.5.",
+      "sample_size": "",
+      "notes": "Reviewed 3 December 2026. Official StatFin 13ud iutbook, total gender, total age. Historical values use the current 27 November 2026 table vintage, not assumed original publication dates. The question combines listening and downloading audiobooks; it does not measure completed listening, subscriptions or annual participation. SIMS methods define permanently resident people 16-89, whole Finland, population-register random sample, mixed online/telephone collection, and nonresponse weights by sex, age, education, language, region and municipality type. Methods explicitly give2024full respondent n=3524 (gross 6500,response 54.5%); valid question-specific n and iutbook sampling error are not published. Never apply the 2024 sample to earlier years. API2025/2026 entries are null with.....=not asked. No growth or country ranking derived."
+    },
+    {
+      "country_iso3": "FIN",
+      "country": "Finland",
+      "year": 2024,
+      "participation": 26.0,
+      "denominator": "All persons age 16-89 permanently residing in Finland; weighted population percentage",
+      "population": "Population age 16-89 permanently residing in Finland; whole-country weighted sample survey",
+      "period": "Past 3 months before data collection; listened to or downloaded audiobooks",
+      "comparison_group": "Finland past-three-month audiobook listening or downloading, age 16-89",
+      "source_id": "statfin_sutivi_audio",
+      "source_url": "https://pxdata.stat.fi/PXWeb/pxweb/en/StatFin/StatFin__sutivi/13ud.px",
+      "evidence_locator": "StatFin 13ud; contentscode=iutbook; sukupuoli_9_20180101=SSS; ika_10v_15_20221116=SSS; timeperiod_y=2024. Current table updated 27 November 2026. Methods SIMS3.3,3.6,3.7,18.1,18.5.",
+      "sample_size": 3524,
+      "notes": "Reviewed 3 December 2026. Official StatFin 13ud iutbook, total gender, total age. Historical values use the current 27 November 2026 table vintage, not assumed original publication dates. The question combines listening and downloading audiobooks; it does not measure completed listening, subscriptions or annual participation. SIMS methods define permanently resident people 16-89, whole Finland, population-register random sample, mixed online/telephone collection, and nonresponse weights by sex, age, education, language, region and municipality type. Methods explicitly give2024full respondent n=3524 (gross 6500,response 54.5%); valid question-specific n and iutbook sampling error are not published. Never apply the 2024 sample to earlier years. API2025/2026 entries are null with.....=not asked. No growth or country ranking derived."
+    }
+  ],
+  "missing_years": [
+    {
+      "year": 2025,
+      "value": null,
+      "status": ".....",
+      "meaning": "not asked"
+    },
+    {
+      "year": 2026,
+      "value": null,
+      "status": ".....",
+      "meaning": "not asked"
+    }
+  ],
+  "method_retrieval": "Official full methods page read via webtool. Direct urllib retrieval returned403; APImetadata anddata retrieval succeeded200.",
+  "limitations": [
+    "Listening or downloading combines two actions; not completed consumption or pure listening reach.",
+    "Three-month recall is not comparable to daily/weekly/monthly/annual/lifetime measures.",
+    "2024sample is fullsurvey n=3524; item-validn notpublished. Older sample sizes notverified.",
+    "No original firstpublicationdates or growth inferred.",
+    "Methods page warns some content may not be up to date; sample paragraph explicitly labeled2024."
+  ],
+  "accepted_use": "Activity evidence and original source details only. Do not set listening audience flags."
+}

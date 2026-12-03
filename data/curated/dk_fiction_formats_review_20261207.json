@@ -1,0 +1,98 @@
+{
+  "reviewed_on": "2026-12-07",
+  "source_id": "dst_dk_fiction_formats",
+  "report_vintage": "StatBank annual KV2LIT2, updated 2026-03-04 08:00 as labelled in table metadata",
+  "observation_years": [
+    2024,
+    2025
+  ],
+  "geography": "Denmark",
+  "unit": "Percent of population",
+  "population": "Residents in Denmark age 16+; fiction format question in a randomly assigned web survey module",
+  "denominator": "Weighted percent of the Danish resident population age 16+",
+  "period": "Usual fiction formats; past 12 months for fiction eligibility, no separate format recall window",
+  "survey_question": "Usual formats used to read or listen to fiction. More than one answer allowed.",
+  "weighting": "Responses weighted using background variables from the population register. Annual survey aggregates four quarterly collections.",
+  "sample_size": "Item-specific respondent counts are not given by the table.",
+  "questionnaire_routing": "Module 1 is assigned to a random quarter of web respondents. M1_lit_format is asked when M1_litskoen_freq is 1 through 6, after the past-year books screening question. The preceding fiction frequency scale changed in 2025. The format item has no independent time window. The table explicitly uses percentage of population despite questionnaire routing.",
+  "scope_limit": "Fiction only. Do not combine with the distinct Danish Mofibo survey, generic audiobook audience figures, nonfiction, or genre preference data.",
+  "table_url": "https://www.statbank.dk/KV2LIT2",
+  "metadata_url": "https://api.statbank.dk/v1/tableinfo/KV2LIT2?format=JSON&lang=en",
+  "metadata_sha256": "23ea08ad3246ca58db240fee0f1db1757119a95e997707c4cd15d0d6c7a60be9",
+  "data_request": {
+    "url": "https://api.statbank.dk/v1/data",
+    "method": "POST",
+    "json": {
+      "table": "KV2LIT2",
+      "format": "CSV",
+      "lang": "en",
+      "variables": [
+        {
+          "code": "FORMAT",
+          "values": [
+            "40720",
+            "40730",
+            "40740"
+          ]
+        },
+        {
+          "code": "KØN",
+          "values": [
+            "10"
+          ]
+        },
+        {
+          "code": "ALDER",
+          "values": [
+            "TOT"
+          ]
+        },
+        {
+          "code": "Tid",
+          "values": [
+            "2024",
+            "2025"
+          ]
+        }
+      ]
+    }
+  },
+  "csv_sha256": "318b534efb1ebee5499e9339c3282f9a3911195294d533c725362fce17b0fe53",
+  "data_cells": [
+    {
+      "format": "Physical books",
+      "format_code": "40720",
+      "2024": 58,
+      "2025": 53
+    },
+    {
+      "format": "E-books",
+      "format_code": "40730",
+      "2024": 18,
+      "2025": 17
+    },
+    {
+      "format": "Audio books",
+      "format_code": "40740",
+      "2024": 28,
+      "2025": 26
+    }
+  ],
+  "questionnaires": [
+    {
+      "year": 2024,
+      "url": "https://www.dst.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?fi=7236016330931&fo=0&ext=kvaldel",
+      "sha256": "e3b0b105d51c2c64b2ff50a139ede2291265c3233496121d807fb52bd7faaf57",
+      "locator": "Cover; pp.2–3 common module FM1_boeger; p.12 M1_litskoen_freq and M1_lit_format."
+    },
+    {
+      "year": 2025,
+      "url": "https://www.dst.dk/Site/Dst/SingleFiles/GetArchiveFile.aspx?fi=1808816330932&fo=0&ext=kvaldel",
+      "sha256": "8f733ca788e8f316d5a3e4ae936d7c58a516ccbc88f7e5cd310e5f5bea940195",
+      "locator": "Cover; pp.2–3 common module FM1_boeger; pp.13–14 M1_litskoen_freq and M1_lit_format."
+    }
+  ],
+  "methodology_url": "https://www.dst.dk/en/Statistik/dokumentation/documentationofstatistics/cultural-habits-survey",
+  "release_2024_url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=49882",
+  "release_2024_date": "2025-03-03"
+}

@@ -1,0 +1,152 @@
+{
+  "reviewed_on": "2026-12-07",
+  "scope": "Official releases identified by the scheduled checks and a targeted review of historical public tables. Review dates, observation periods and publication dates refer to different events.",
+  "accepted": {
+    "danish_fiction_format_percentages": 6,
+    "digital_library_format_loan_counts": 16,
+    "lending_networks": [
+      "Copenhagen, Denmark · Copenhagen Libraries · eReolen",
+      "Finland · Municipal E-library",
+      "OverDrive worldwide"
+    ],
+    "danish_physical_loan_counts_in_inventory": 16,
+    "retailer_catalogue_counts_in_inventory": 3
+  },
+  "files": [
+    "dk_fiction_formats_review_20261207.json",
+    "company_release_review_20261207.json",
+    "library_lending_review_20261207.json"
+  ],
+  "dutch_retail_catalogue": {
+    "publisher": "KVB Boekwerk",
+    "source_url": "https://kvbboekwerk.nl/wp-content/uploads/2026/12/uitdagingen-en-initiatieven-in-het-boekenvak-deel-3.pdf",
+    "release_url": "https://kvbboekwerk.nl/innovatie/innovatieonderzoeken/de-digitale-boekenmarkt-van-grote-doorbraak-naar-slimme-verbeteringen",
+    "publication_date": "2026-12-01",
+    "report_vintage": "Uitdagingen en initiatieven in het boekenvak, part 3, 1 December 2026",
+    "observation_period": "2026-08",
+    "unit": "Available Dutch-language titles in each format",
+    "geography": "Netherlands, Libris.nl online bookshop",
+    "population": "Dutch-language titles available to order on Libris.nl at the time of the inventory. The same work may be available in multiple formats.",
+    "recall_period": "Retailer catalogue snapshot in August 2026. Exact observation day unpublished.",
+    "observations": [
+      {
+        "format": "Print",
+        "value": 118413,
+        "evidence_locator": "PDF page 12, section 4.3.1, first paragraph."
+      },
+      {
+        "format": "Ebook",
+        "value": 69514,
+        "evidence_locator": "PDF page 12, section 4.3.1, first paragraph."
+      },
+      {
+        "format": "Audiobook",
+        "value": 17815,
+        "evidence_locator": "PDF page 12, section 4.3.2, first paragraph."
+      }
+    ],
+    "interpretation": "Catalogue availability at one retailer. Sales, demand, national coverage and genre preferences require separate evidence."
+  },
+  "source_checks": [
+    {
+      "source_id": "eurostat",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_scp27?lang=EN&sinceTimePeriod=2022",
+      "status": "Official feed matched the previous dimension definitions, observations and value flags. Latest observation year 2022."
+    },
+    {
+      "source_id": "ssb_no",
+      "source_url": "https://www.ssb.no/en/statbank/table/11556",
+      "status": "Official print and ebook cells and flags reconciled. The 2025 Media Barometer remains the latest reviewed report. Broader audio media figures were excluded."
+    },
+    {
+      "source_id": "statfin_sutivi_audio",
+      "source_url": "https://pxdata.stat.fi/PxWeb/api/v1/en/StatFin/sutivi/13ud.px",
+      "locator": "Table 13ud, contentscode=iutbook, all ages in scope and all sexes, 2022–2026.",
+      "status": "The API response matches the 27 November 2026 vintage. Percentages for listening to or downloading audiobooks in the last three months are 25, 26 and 26 for 2022–2024. The 2025 and 2026 cells are marked not asked."
+    },
+    {
+      "source_id": "pew_us",
+      "source_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/04/S_26.04.09_books_topline.pdf#page=3",
+      "locator": "American Trends Panel wave 181, page 3, BOOKS2 BASED ON ALL ADULTS, October 6–16, 2025.",
+      "status": "Chart and topline agree. Among US adults, 64% read print, 31% read ebooks and 26% listened to audiobooks in the preceding 12 months. Survey modes changed after 2021."
+    },
+    {
+      "source_id": "cnl_fr",
+      "source_url": "https://centrenationaldulivre.fr/donnees-cles/les-francais-et-la-lecture-en-2025",
+      "status": "The latest identified national biennial reading barometer remains the 2025 report."
+    },
+    {
+      "source_id": "nordicom_se",
+      "source_url": "https://www.nordicom.gu.se/sv/fakta-analys/mediebarometern",
+      "status": "The index identifies the 2025 Media Barometer, published 5 May 2026."
+    },
+    {
+      "source_id": "booknet_ca",
+      "source_url": "https://booknetcanada.ca/blog/2026/11/30/subject-spotlight-romance-in-2026/",
+      "status": "November 30 spotlight describes reporting-panel retail sales, loans and renewals for romance in Q3 2026. None supplies a national genre preference denominator."
+    },
+    {
+      "source_id": "aap_us_annual",
+      "source_url": "https://publishers.org/news/",
+      "status": "September and year-to-date StatShot amounts from the November 24 release were documented in the November 30 review. No annual observation added."
+    },
+    {
+      "source_id": "uk_pa_industry",
+      "source_url": "https://www.publishers.org.uk/publishing-reaches-highest-ever-revenue-in-2025/",
+      "status": "2025 annual release located. No newer annual result validated."
+    },
+    {
+      "source_id": "se_bfs_retail_2025",
+      "source_url": "https://booksellers.se/bokforsaljningsstatistiken-for-arets-tredje-kvartal/",
+      "status": "Third-quarter 2026 release identified. A quarterly release does not extend the annual series."
+    },
+    {
+      "source_id": "fi_sky_annual_sales",
+      "source_url": "https://kustantajat.fi/tilastot",
+      "status": "January to September 2026 trade reporting is a partial year. The previously documented 2025 audio revenue discrepancy remains unresolved.",
+      "verification": {
+        "observation_year": 2025,
+        "same_publisher_views": [
+          {
+            "url": "https://tilastointi.kustantajat.fi/Api/Report/vuositilasto/aanikirjojen-myynti?language=FIN&time=2025",
+            "locator": "Yleinen kirjallisuus yhteensä, 2025 Yhteensä 1000 €",
+            "thousand_eur": 43360
+          },
+          {
+            "url": "https://tilastointi.kustantajat.fi/Api/Report/ReportExcel?raportName=aanikirjojen-myynti&lang=FIN",
+            "locator": "Raportti!G11",
+            "thousand_eur": 43610,
+            "sha256": "c84d43e89c15d9b46c6e7945d553b5116642158b13de480912fc8079abd6c693"
+          }
+        ],
+        "resolution": "Both publisher views checked on 7 December. Annual 2025 audiobook revenue held pending publisher reconciliation."
+      }
+    },
+    {
+      "publisher": "Audio Publishers Association",
+      "source_url": "https://www.audiopub.org/surveys",
+      "status": "The June 2026 release covers separate US 2025 annual audiobook sales and February 2026 consumer research. No later annual sales observation validated."
+    }
+  ],
+  "automated_access_failures": [
+    {
+      "source_id": "company:simon_schuster",
+      "check_url": "https://www.simonandschuster.com/p/help-purchasing-books",
+      "notes": "HTTP Error 403: Forbidden. Manual review: Purchasing Books, Shipping Information and Digital Purchases. The public page documents fulfillment of ebooks and digital audiobooks.",
+      "review_evidence_url": "https://www.simonandschuster.com/p/help-purchasing-books",
+      "review_evidence_locator": "Purchasing Books, Shipping Information and Digital Purchases. The public page documents fulfillment of ebooks and digital audiobooks."
+    },
+    {
+      "source_id": "company:scholastic",
+      "check_url": "https://investor.scholastic.com/financial-information/annual-reports",
+      "notes": "HTTP Error 403: Forbidden. Manual review: December 3 announcement, opening paragraph. The company scheduled its fiscal Q2 2027 earnings announcement for December 17. It provides no quarterly results.",
+      "review_evidence_url": "https://investor.scholastic.com/news-releases/news-release-details/scholastic-corporation-announces-date-second-quarter-fiscal-2027",
+      "review_evidence_locator": "December 3 announcement, opening paragraph. The company scheduled its fiscal Q2 2027 earnings announcement for December 17. It provides no quarterly results."
+    }
+  ],
+  "limits": [
+    "Library loan records count transactions. Borrowers, listeners, subscribers, net revenue and listening hours require their own sources.",
+    "Service footprints may overlap and change annually. Each chart uses one service and format. No cross-vintage growth calculated.",
+    "The Danish fiction question and the all-genre national listening studies retain separate definitions. Public sources reviewed are not exhaustive."
+  ]
+}

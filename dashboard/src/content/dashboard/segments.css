@@ -1,0 +1,91 @@
+.segment-chart-layout {
+  display: grid;
+  grid-template-columns: minmax(160px, .7fr) minmax(0, 2fr);
+  gap: clamp(18px, 3vw, 42px);
+  align-items: stretch;
+}
+
+.segment-chart-total {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(22px, 3vw, 38px);
+  color: var(--text);
+  background: linear-gradient(135deg, light-dark(#e0e7eb, #292731), light-dark(#edf0f1, #1b1b22));
+  border: 1px solid var(--border);
+  border-radius: 3px;
+}
+
+.segment-chart-total strong {
+  font-family: var(--atlas-serif, "Instrument Serif", Georgia, serif);
+  color: light-dark(#425e70, #d9c5cf);
+  font-size: clamp(54px, 5.7vw, 86px);
+  font-weight: 400;
+  line-height: 1;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.segment-chart-total > span { margin-top: 12px; font-size: 15px; line-height: 1.4; max-width: 20ch; }
+.segment-chart-total small, .segment-chart-total p { color: var(--secondary); font-size: 12px; line-height: 1.4; margin: 12px 0 0; }
+.segment-chart-groups { display: grid; align-content: center; gap: 2px; min-width: 0; }
+
+.segment-chart-choice {
+  --segment-color: var(--accent);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  gap: 5px 12px;
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 12px 10px;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+}
+
+.segment-chart-choice[data-segment="audience_money"] { --segment-color: light-dark(#425e70, #d9c5cf); }
+.segment-chart-choice[data-segment="audience_gap_money"] { --segment-color: light-dark(#596b86, #a5adc6); }
+.segment-chart-choice[data-segment="audio_gap_audience"] { --segment-color: light-dark(#785974, #ba9db6); }
+.segment-chart-choice[data-segment="books_only"] { --segment-color: light-dark(#68777d, #9aa8ad); }
+.segment-chart-choice:disabled { opacity: .63; cursor: default; }
+.segment-chart-choice:hover:enabled { background: color-mix(in srgb, var(--segment-color) 7%, var(--surface)); }
+.segment-chart-choice[aria-pressed="true"] { border-color: var(--segment-color); background: color-mix(in srgb, var(--segment-color) 9%, var(--surface)); }
+.segment-chart-choice:focus-visible { outline: 3px solid var(--text); outline-offset: 1px; }
+.segment-chart-name, .segment-chart-count { align-self: baseline; font-size: 14px; line-height: 1.3; font-weight: 600; }
+.segment-chart-count { font-variant-numeric: tabular-nums; }
+.segment-chart-track { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 3px; align-items: flex-start; min-height: 8px; }
+.segment-chart-track i { width: 9px; height: 9px; background: var(--segment-color); border-radius: 1px; }
+.segment-chart .atlas-note { margin-top: 16px; }
+
+.segment-profile-summary { padding-inline-start: 16px; border-inline-start: 3px solid light-dark(#425e70, #d9c5cf); }
+.segment-profile-summary strong { font-size: 17px; color: var(--text); }
+.segment-profile-summary p { margin: 5px 0 0; color: var(--secondary); line-height: 1.5; }
+.segment-profile dl { margin: 20px 0 0; display: grid; gap: 12px; }
+.segment-profile dt { font-weight: 600; font-size: 13px; color: var(--text); }
+.segment-profile dd { margin: 5px 0 0; font-size: 13px; line-height: 1.4; color: var(--secondary); }
+.segment-evidence-list { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
+.segment-evidence-list > div { padding: 12px; border: 1px solid var(--border); border-radius: 3px; }
+.segment-evidence-list > div[data-available="true"] { background: color-mix(in srgb, light-dark(#425e70, #d9c5cf) 8%, var(--surface)); }
+.segment-evidence-list dt::before { content: ""; display: inline-block; height: 7px; width: 7px; border: 1px solid var(--secondary); border-radius: 50%; margin-inline-end: 6px; }
+.segment-evidence-list [data-available="true"] dt::before { background: light-dark(#425e70, #d9c5cf); border-color: light-dark(#425e70, #d9c5cf); }
+.segment-reading-context { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); padding-block-start: 14px; border-top: 1px solid var(--border); }
+
+@media (max-width: 670px) {
+  .atlas-dashboard .segment-chart > .component-header.has-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .segment-chart .component-header.has-controls .component-title { align-self: flex-start; flex: 0 0 auto; }
+  .segment-chart-layout { grid-template-columns: 1fr; gap: 10px; }
+  .segment-chart-total { flex-direction: row; align-items: center; justify-content: flex-start; flex-wrap: wrap; gap: 6px 12px; padding: 14px 18px; }
+  .segment-chart-total strong { font-size: 48px; }
+  .segment-chart-total > span { margin: 0; max-width: 16ch; font-size: 13px; }
+  .segment-chart-total small { margin: 0 0 0 auto; }
+  .segment-chart-total p { flex-basis: 100%; margin-top: 0; }
+}

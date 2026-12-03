@@ -1,0 +1,205 @@
+{
+  "status": "Accepted after independent table and scope review",
+  "reviewed_on": "2026-12-03",
+  "source_register_entries": [
+    {
+      "source_id": "dk_df_industry_2025",
+      "title": "Danish publisher audiobook revenue, 2025 annual report vintage",
+      "provider": "Danske Forlag",
+      "country_iso3": "DNK",
+      "survey_year": 2025,
+      "review_status": "data_extracted",
+      "book_participation": "not_measured",
+      "audiobook_separate": "revenue_only",
+      "genre_detail": "not_extracted",
+      "population": "Reporting Danish publishers; publisher sales of audiobooks to resellers, public institutions and directly to consumers, within a reporting collection estimated to cover around 85% of Danish publisher print and digital sales; includes diverse sales to foreign destinations; excludes foreign rights licensing; not retail consumer spending or listener reach",
+      "recall_period": "calendar_year",
+      "access": "Official public association report PDF, current 2025 report vintage",
+      "source_url": "https://www.danskeforlag.dk/media/jpjo0sob/danske-forlags-aarsstatistik-2025_grafer.pdf",
+      "evidence_locator": "PDF page 7, charts 7a and 7b, Lydbøger amounts; methods in companion summary PDF page 4",
+      "comparability_notes": "Both values are from the same 2025 annual report vintage released 27 April 2026. Visually verified in PDF page 7, charts 7a and 7b. Source unit is DKK million; source amounts 249,1 and 249,5 retained as 249.1 and 249.5. The 2024 amount is revised relative to the previous report (224.4); do not mix vintages or infer growth from different releases. Reporting collection can change as new publishers report or categories change. Methodology is in the companion summary PDF page 4; the 85% coverage estimate applies to publisher print/digital sales overall, not a separately established audiobook coverage rate. Exact tax treatment is not separately stated in the reviewed pages. No currency conversion, interpolation, subscriber estimate, market share or computed growth.",
+      "next_action": "Check the next official release and validate extraction before changing amounts; preserve member scope and report vintage",
+      "reviewed_on": "2026-12-03",
+      "publication_date": "2026-04-27"
+    },
+    {
+      "source_id": "no_npa_industry_2025",
+      "title": "Norwegian member publisher audiobook revenue, Bokmarkedet 2025 v3",
+      "provider": "Den norske Forleggerforening",
+      "country_iso3": "NOR",
+      "survey_year": 2025,
+      "review_status": "data_extracted",
+      "book_participation": "not_measured",
+      "audiobook_separate": "revenue_only",
+      "genre_detail": "not_extracted",
+      "population": "Reported audiobook revenue of Norwegian Publishers Association member publishers only, book groups 8.1, 8.2 and 8.8 combined; physical and digital audiobook sales including streaming receipts, and general, educational and professional segments; reporting-member composition changes across years; not a full Norwegian retail market estimate, streaming platform turnover or national listener reach",
+      "recall_period": "calendar_year",
+      "access": "Official public association report PDF, current 2025 report vintage",
+      "source_url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf",
+      "evidence_locator": "Printed page 37 / PDF page 39, Hovedtall siste 5 år; member-only scope printed page 11 / PDF page 13",
+      "comparability_notes": "All four amounts come from the same current Bokmarkedet 2025 v3 report, visually verified in printed page 37 / PDF page 39, Hovedtall siste 5 år, Forlagsomsetning i 1000 kr row. Original NOK thousand values divided by 1000 solely to express NOK million; original values are 319965, 328305, 381121 and 410016 for 2022–2025. No FX conversion. Part 2 is reported member-publisher turnover only; printed page 11 / PDF page 13 warns membership changes can materially affect annual differences. Audiobook reporting publishers count changes 36,35,34,33 in 2022–2025. Do not treat this as a matched panel, calculate growth, add estimated retail values, or pool with the separate all-publisher stream listening count. The first report release is dated 8 June 2026; the current v3 PDF metadata was created/modified 9 June 2026, but its exact public posting date is unverified. publication_date therefore retains year-only precision 2026 for this current file. Tax treatment not separately extracted.",
+      "next_action": "Check the next official release and validate extraction before changing amounts; preserve member scope and report vintage",
+      "reviewed_on": "2026-12-03",
+      "publication_date": "2026"
+    }
+  ],
+  "source_check_proposals": [
+    {
+      "source_id": "dk_df_industry_2025",
+      "source_name": "Danish publisher audiobook revenue, 2025 annual report vintage",
+      "latest_observation_year": 2025,
+      "update_method": "Check release; validate new extraction",
+      "last_checked_at": "2026-12-03T14:08:24+00:00",
+      "last_success_at": "2026-12-03T14:08:24+00:00",
+      "review_pending": false,
+      "status": "Source checked; reviewed data retained",
+      "notes": "Official public PDF retrieved successfully; exact audiobook monetary rows and reporting scope visually reviewed. Future file changes still need extraction review; do not infer growth across changed publisher panels or report vintages.",
+      "sha256": "f555650625dc8c9f5e5439b8bbd390d09a1aa40bad3c0787b8d54fbdca7ae787",
+      "check_url": "https://www.danskeforlag.dk/media/jpjo0sob/danske-forlags-aarsstatistik-2025_grafer.pdf"
+    },
+    {
+      "source_id": "no_npa_industry_2025",
+      "source_name": "Norwegian member publisher audiobook revenue, Bokmarkedet 2025 v3",
+      "latest_observation_year": 2025,
+      "update_method": "Check release; validate new extraction",
+      "last_checked_at": "2026-12-03T14:08:24+00:00",
+      "last_success_at": "2026-12-03T14:08:24+00:00",
+      "review_pending": false,
+      "status": "Source checked; reviewed data retained",
+      "notes": "Official public PDF retrieved successfully; exact audiobook monetary rows and reporting scope visually reviewed. Future file changes still need extraction review; do not infer growth across changed publisher panels or report vintages.",
+      "sha256": "4530162b4cfbf59bc074827c8ddc000d136c418f4078b3ef0254171b238bcc87",
+      "check_url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf"
+    }
+  ],
+  "downloads": [
+    {
+      "file": "dk_2025_graphs.pdf",
+      "url": "https://www.danskeforlag.dk/media/jpjo0sob/danske-forlags-aarsstatistik-2025_grafer.pdf",
+      "status": 200,
+      "bytes": 559716,
+      "sha256": "f555650625dc8c9f5e5439b8bbd390d09a1aa40bad3c0787b8d54fbdca7ae787"
+    },
+    {
+      "file": "dk_2025_summary.pdf",
+      "url": "https://www.danskeforlag.dk/media/c3yfvkkp/danske-forlags-aarsstatistik-2025.pdf",
+      "status": 200,
+      "bytes": 385454,
+      "sha256": "3e3cfbbc6211dc74e985dbc63c9456d28469b73dac4dc63de18a5c169d3080ce"
+    },
+    {
+      "file": "no_2025.pdf",
+      "url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf",
+      "status": 200,
+      "bytes": 3458381,
+      "sha256": "4530162b4cfbf59bc074827c8ddc000d136c418f4078b3ef0254171b238bcc87"
+    }
+  ],
+  "publication_evidence": [
+    {
+      "url": "https://www.danskeforlag.dk/nyheder/2025-et-politisk-jubelaar-men-forlagenes-omsaetning-stagnerede/",
+      "locator": "Dated heading:2026-04-27; links official 2025 report"
+    },
+    {
+      "url": "https://forleggerforeningen.no/nyhetsarkiv/sterk-vekst-i-allmennmarkedet-fortsatt-utfordringer-i-skole-og-utdanningsmarkedet/",
+      "locator": "Publisert08.06.2026 and report launch paragraph. Current v3 creation metadata09June2026 is not a verified public posting date; retain publication year2026 for current file."
+    }
+  ],
+  "unresolved": [
+    {
+      "country": "Finland",
+      "issue": "Existing curated record says official HTML and official Excel disagree on2025 audiobook amount. No new extraction proposed without resolving vintage/definition mismatch."
+    }
+  ],
+  "added_observations": [
+    {
+      "series_id": "dk_df_audiobook_publisher_revenue_2026_vintage",
+      "country_iso3": "DNK",
+      "country": "Denmark",
+      "year": 2024,
+      "metric": "Reporting publisher audiobook revenue",
+      "value": 249.1,
+      "unit": "DKK million",
+      "scope": "Reporting Danish publishers; publisher sales of audiobooks to resellers, public institutions and directly to consumers, within a reporting collection estimated to cover around 85% of Danish publisher print and digital sales; includes diverse sales to foreign destinations; excludes foreign rights licensing; not retail consumer spending or listener reach",
+      "source_id": "dk_df_industry_2025",
+      "source_url": "https://www.danskeforlag.dk/media/jpjo0sob/danske-forlags-aarsstatistik-2025_grafer.pdf",
+      "evidence_locator": "PDF page 7 (index 6), chart 7a, Forlagenes digitale omsætning fordelt på e-bøger, lydbøger og andet digitalt salg, 2024; Lydbøger legend amount. Methods: companion 2025 summary PDF page 4.",
+      "publication_date": "2026-04-27",
+      "notes": "Both values are from the same 2025 annual report vintage released 27 April 2026. Visually verified in PDF page 7, charts 7a and 7b. Source unit is DKK million; source amounts 249,1 and 249,5 retained as 249.1 and 249.5. The 2024 amount is revised relative to the previous report (224.4); do not mix vintages or infer growth from different releases. Reporting collection can change as new publishers report or categories change. Methodology is in the companion summary PDF page 4; the 85% coverage estimate applies to publisher print/digital sales overall, not a separately established audiobook coverage rate. Exact tax treatment is not separately stated in the reviewed pages. No currency conversion, interpolation, subscriber estimate, market share or computed growth."
+    },
+    {
+      "series_id": "dk_df_audiobook_publisher_revenue_2026_vintage",
+      "country_iso3": "DNK",
+      "country": "Denmark",
+      "year": 2025,
+      "metric": "Reporting publisher audiobook revenue",
+      "value": 249.5,
+      "unit": "DKK million",
+      "scope": "Reporting Danish publishers; publisher sales of audiobooks to resellers, public institutions and directly to consumers, within a reporting collection estimated to cover around 85% of Danish publisher print and digital sales; includes diverse sales to foreign destinations; excludes foreign rights licensing; not retail consumer spending or listener reach",
+      "source_id": "dk_df_industry_2025",
+      "source_url": "https://www.danskeforlag.dk/media/jpjo0sob/danske-forlags-aarsstatistik-2025_grafer.pdf",
+      "evidence_locator": "PDF page 7 (index 6), chart 7b, Forlagenes digitale omsætning fordelt på e-bøger, lydbøger og andet digitalt salg, 2025; Lydbøger legend amount. Methods: companion 2025 summary PDF page 4.",
+      "publication_date": "2026-04-27",
+      "notes": "Both values are from the same 2025 annual report vintage released 27 April 2026. Visually verified in PDF page 7, charts 7a and 7b. Source unit is DKK million; source amounts 249,1 and 249,5 retained as 249.1 and 249.5. The 2024 amount is revised relative to the previous report (224.4); do not mix vintages or infer growth from different releases. Reporting collection can change as new publishers report or categories change. Methodology is in the companion summary PDF page 4; the 85% coverage estimate applies to publisher print/digital sales overall, not a separately established audiobook coverage rate. Exact tax treatment is not separately stated in the reviewed pages. No currency conversion, interpolation, subscriber estimate, market share or computed growth."
+    },
+    {
+      "series_id": "no_npa_member_audiobook_revenue_2026_vintage",
+      "country_iso3": "NOR",
+      "country": "Norway",
+      "year": 2022,
+      "metric": "Member publisher audiobook revenue",
+      "value": 319.965,
+      "unit": "NOK million",
+      "scope": "Reported audiobook revenue of Norwegian Publishers Association member publishers only, book groups 8.1, 8.2 and 8.8 combined; physical and digital audiobook sales including streaming receipts, and general, educational and professional segments; reporting-member composition changes across years; not a full Norwegian retail market estimate, streaming platform turnover or national listener reach",
+      "source_id": "no_npa_industry_2025",
+      "source_url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf",
+      "evidence_locator": "Printed page 37 / PDF page 39 (index 38), Hovedtall siste 5 år, Bokgruppe 8.1, 8.2 og 8.8 – Lydbøker samlet, Forlagsomsetning i 1000 kr row, 2022 column. Member-only scope: printed page 11 / PDF page 13.",
+      "publication_date": "2026",
+      "notes": "All four amounts come from the same current Bokmarkedet 2025 v3 report, visually verified in printed page 37 / PDF page 39, Hovedtall siste 5 år, Forlagsomsetning i 1000 kr row. Original NOK thousand values divided by 1000 solely to express NOK million; original values are 319965, 328305, 381121 and 410016 for 2022–2025. No FX conversion. Part 2 is reported member-publisher turnover only; printed page 11 / PDF page 13 warns membership changes can materially affect annual differences. Audiobook reporting publishers count changes 36,35,34,33 in 2022–2025. Do not treat this as a matched panel, calculate growth, add estimated retail values, or pool with the separate all-publisher stream listening count. The first report release is dated 8 June 2026; the current v3 PDF metadata was created/modified 9 June 2026, but its exact public posting date is unverified. publication_date therefore retains year-only precision 2026 for this current file. Tax treatment not separately extracted."
+    },
+    {
+      "series_id": "no_npa_member_audiobook_revenue_2026_vintage",
+      "country_iso3": "NOR",
+      "country": "Norway",
+      "year": 2023,
+      "metric": "Member publisher audiobook revenue",
+      "value": 328.305,
+      "unit": "NOK million",
+      "scope": "Reported audiobook revenue of Norwegian Publishers Association member publishers only, book groups 8.1, 8.2 and 8.8 combined; physical and digital audiobook sales including streaming receipts, and general, educational and professional segments; reporting-member composition changes across years; not a full Norwegian retail market estimate, streaming platform turnover or national listener reach",
+      "source_id": "no_npa_industry_2025",
+      "source_url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf",
+      "evidence_locator": "Printed page 37 / PDF page 39 (index 38), Hovedtall siste 5 år, Bokgruppe 8.1, 8.2 og 8.8 – Lydbøker samlet, Forlagsomsetning i 1000 kr row, 2023 column. Member-only scope: printed page 11 / PDF page 13.",
+      "publication_date": "2026",
+      "notes": "All four amounts come from the same current Bokmarkedet 2025 v3 report, visually verified in printed page 37 / PDF page 39, Hovedtall siste 5 år, Forlagsomsetning i 1000 kr row. Original NOK thousand values divided by 1000 solely to express NOK million; original values are 319965, 328305, 381121 and 410016 for 2022–2025. No FX conversion. Part 2 is reported member-publisher turnover only; printed page 11 / PDF page 13 warns membership changes can materially affect annual differences. Audiobook reporting publishers count changes 36,35,34,33 in 2022–2025. Do not treat this as a matched panel, calculate growth, add estimated retail values, or pool with the separate all-publisher stream listening count. The first report release is dated 8 June 2026; the current v3 PDF metadata was created/modified 9 June 2026, but its exact public posting date is unverified. publication_date therefore retains year-only precision 2026 for this current file. Tax treatment not separately extracted."
+    },
+    {
+      "series_id": "no_npa_member_audiobook_revenue_2026_vintage",
+      "country_iso3": "NOR",
+      "country": "Norway",
+      "year": 2024,
+      "metric": "Member publisher audiobook revenue",
+      "value": 381.121,
+      "unit": "NOK million",
+      "scope": "Reported audiobook revenue of Norwegian Publishers Association member publishers only, book groups 8.1, 8.2 and 8.8 combined; physical and digital audiobook sales including streaming receipts, and general, educational and professional segments; reporting-member composition changes across years; not a full Norwegian retail market estimate, streaming platform turnover or national listener reach",
+      "source_id": "no_npa_industry_2025",
+      "source_url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf",
+      "evidence_locator": "Printed page 37 / PDF page 39 (index 38), Hovedtall siste 5 år, Bokgruppe 8.1, 8.2 og 8.8 – Lydbøker samlet, Forlagsomsetning i 1000 kr row, 2024 column. Member-only scope: printed page 11 / PDF page 13.",
+      "publication_date": "2026",
+      "notes": "All four amounts come from the same current Bokmarkedet 2025 v3 report, visually verified in printed page 37 / PDF page 39, Hovedtall siste 5 år, Forlagsomsetning i 1000 kr row. Original NOK thousand values divided by 1000 solely to express NOK million; original values are 319965, 328305, 381121 and 410016 for 2022–2025. No FX conversion. Part 2 is reported member-publisher turnover only; printed page 11 / PDF page 13 warns membership changes can materially affect annual differences. Audiobook reporting publishers count changes 36,35,34,33 in 2022–2025. Do not treat this as a matched panel, calculate growth, add estimated retail values, or pool with the separate all-publisher stream listening count. The first report release is dated 8 June 2026; the current v3 PDF metadata was created/modified 9 June 2026, but its exact public posting date is unverified. publication_date therefore retains year-only precision 2026 for this current file. Tax treatment not separately extracted."
+    },
+    {
+      "series_id": "no_npa_member_audiobook_revenue_2026_vintage",
+      "country_iso3": "NOR",
+      "country": "Norway",
+      "year": 2025,
+      "metric": "Member publisher audiobook revenue",
+      "value": 410.016,
+      "unit": "NOK million",
+      "scope": "Reported audiobook revenue of Norwegian Publishers Association member publishers only, book groups 8.1, 8.2 and 8.8 combined; physical and digital audiobook sales including streaming receipts, and general, educational and professional segments; reporting-member composition changes across years; not a full Norwegian retail market estimate, streaming platform turnover or national listener reach",
+      "source_id": "no_npa_industry_2025",
+      "source_url": "https://forleggerforeningen.no/wp-content/uploads/2026/06/Bransjestatistikk_2025_web_v3.pdf",
+      "evidence_locator": "Printed page 37 / PDF page 39 (index 38), Hovedtall siste 5 år, Bokgruppe 8.1, 8.2 og 8.8 – Lydbøker samlet, Forlagsomsetning i 1000 kr row, 2025 column. Member-only scope: printed page 11 / PDF page 13.",
+      "publication_date": "2026",
+      "notes": "All four amounts come from the same current Bokmarkedet 2025 v3 report, visually verified in printed page 37 / PDF page 39, Hovedtall siste 5 år, Forlagsomsetning i 1000 kr row. Original NOK thousand values divided by 1000 solely to express NOK million; original values are 319965, 328305, 381121 and 410016 for 2022–2025. No FX conversion. Part 2 is reported member-publisher turnover only; printed page 11 / PDF page 13 warns membership changes can materially affect annual differences. Audiobook reporting publishers count changes 36,35,34,33 in 2022–2025. Do not treat this as a matched panel, calculate growth, add estimated retail values, or pool with the separate all-publisher stream listening count. The first report release is dated 8 June 2026; the current v3 PDF metadata was created/modified 9 June 2026, but its exact public posting date is unverified. publication_date therefore retains year-only precision 2026 for this current file. Tax treatment not separately extracted."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+.atlas-listening-card {
+  --atlas-survey-accent: light-dark(#425e70, #d9c5cf);
+  --atlas-survey-observed: light-dark(#617784, #a5a1b5);
+  --atlas-survey-rule: light-dark(#acb8bf, #494552);
+  --atlas-survey-field: light-dark(#e8edef, #1d1d26);
+}
+
+.atlas-listening-explorer {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.atlas-listening-stat {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) minmax(165px, .7fr);
+  align-items: center;
+  gap: clamp(12px, 2.4vw, 32px);
+  padding-block: 4px 12px;
+}
+
+.atlas-listening-rate {
+  color: var(--atlas-survey-accent);
+  font: normal clamp(46px, 5vw, 72px)/1 var(--atlas-serif, "Instrument Serif", Georgia, serif);
+  letter-spacing: -.055em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.atlas-listening-survey, .atlas-listening-base { display: grid; align-content: center; gap: 5px; }
+.atlas-listening-country { color: var(--text); font-weight: 600; font-size: 15px; }
+.atlas-listening-period, .atlas-listening-base strong {
+  color: var(--secondary);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.atlas-listening-base {
+  border-inline-start: 1px solid var(--atlas-survey-rule);
+  padding-inline-start: clamp(12px, 2.2vw, 26px);
+}
+
+.atlas-listening-base > span, .atlas-listening-years > span {
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.atlas-listening-plot { min-width: 0; }
+.atlas-survey-timeline {
+  padding: 3px 4px;
+  border-block: 1px solid var(--atlas-survey-rule);
+  background: linear-gradient(180deg, var(--atlas-survey-field), color-mix(in srgb, var(--atlas-survey-field) 24%, transparent));
+}
+
+.atlas-survey-mark { cursor: pointer; outline: none; }
+.atlas-survey-timeline .chart-tooltip { min-width: 0; width: max-content; max-width: min(230px, 55vw); }
+.atlas-mark-hit { fill: transparent; }
+.atlas-mark-stem { stroke: var(--atlas-survey-observed); stroke-width: 2; }
+.atlas-mark-halo { fill: transparent; stroke: transparent; }
+.atlas-mark-dot { fill: var(--atlas-survey-field); stroke: var(--atlas-survey-observed); stroke-width: 2.5; }
+.atlas-mark-value { fill: var(--secondary); font-size: 12px; font-variant-numeric: tabular-nums; }
+.atlas-survey-mark[data-selected="true"] .atlas-mark-dot { fill: var(--atlas-survey-accent); stroke: var(--atlas-survey-accent); }
+.atlas-survey-mark[data-selected="true"] .atlas-mark-stem { stroke: var(--atlas-survey-accent); stroke-width: 3; }
+.atlas-survey-mark[data-selected="true"] .atlas-mark-halo {
+  fill: color-mix(in srgb, var(--atlas-survey-accent) 15%, transparent);
+  stroke: color-mix(in srgb, var(--atlas-survey-accent) 40%, transparent);
+}
+.atlas-survey-mark[data-selected="true"] .atlas-mark-value { fill: var(--text); font-weight: 700; }
+.atlas-survey-mark:is(:focus-visible, :hover) .atlas-mark-halo { stroke: var(--text); stroke-width: 2; }
+.atlas-listening-years {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 12px;
+}
+
+.atlas-listening-years .data-segmented-control { flex-wrap: wrap; }
+.atlas-listening-years .data-segmented-control-button { min-height: 30px; }
+.atlas-listening-card button.data-segmented-control-button[aria-pressed="true"] {
+  color: var(--text);
+  background-color: color-mix(in srgb, var(--atlas-survey-accent) 23%, var(--surface));
+}
+
+.atlas-listening-gap { margin: 8px 0; color: var(--secondary); font-size: 13px; }
+.atlas-survey-detail { border-top: 1px solid var(--border); font-size: 13px; line-height: 1.55; color: var(--secondary); }
+.atlas-survey-detail summary { padding: 11px 0 3px; cursor: pointer; color: var(--text); font-weight: 600; }
+.atlas-survey-detail summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.atlas-survey-detail dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 22px; margin: 12px 0; }
+.atlas-survey-detail dt { font-weight: 600; color: var(--text); }
+.atlas-survey-detail dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.atlas-survey-detail p { max-width: 95ch; margin: 8px 0; }
+.atlas-survey-detail a { color: var(--atlas-survey-accent); text-underline-offset: 3px; }
+
+@media (max-width: 670px) {
+  .atlas-dashboard .atlas-listening-card > .component-header.has-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .atlas-listening-card .component-header.has-controls .component-title { align-self: flex-start; flex: 0 0 auto; }
+  .atlas-listening-stat { grid-template-columns: max-content 1fr; gap: 6px 16px; }
+  .atlas-listening-base { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; border: 0; padding: 0; }
+  .atlas-listening-years .data-segmented-control-button { min-height: 36px; }
+  .atlas-survey-detail dl { grid-template-columns: 1fr; }
+}
